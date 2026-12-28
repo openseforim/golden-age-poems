@@ -100,9 +100,11 @@ At HathiTrust, from the lists of the Online Books Page (none opened; "US" = acce
 | Brody, *Shir ha-Shirim*, all secular poems of Ibn Gabirol, 1898 | 100638939 | נחר בקראי, ככלות ייני, כתב סתיו |
 | Bialik, Ravnitzky and Yellin, *Shirei Moshe ibn Ezra*, 1928 | 000982495 (US) | כתנות פסים, דדי יפת תאר |
 | Dukes, *Moses ben Esra aus Granada*, 1839 | 006630089 | the same two poems |
-| Moses ibn Ezra, *Tarshish*, ed. Günzburg, 1886 | 100540001 | the whole book of homonym poems |
+| Moses ibn Ezra, *Tarshish*, ed. Günzburg, 1886 | on disk: `moses-ibn-ezra-tarshish-1886.pdf` (Google Books `MwQ_AAAAYAAJ`) | the whole book of homonym poems |
 | Edelman and Dukes, *Treasures of Oxford*, 1851 | 012411161 | poems of Moses ibn Ezra and others |
-| Geiger, *Tsitsim u-Feraḥim*, 1856 | 006630075 | poems of Spain and Italy |
+| Geiger, *Tsitsim u-Feraḥim*, 1856 | on disk: `geiger-tsitsim-1856.pdf` (Google Books `k08oAAAAYAAJ`) | poems of Spain and Italy: German, with the Hebrew on about 35 pages at the end (PDF p. 70 on) |
 | Brody, *Kol Shirei R. Shmuel ha-Nagid*, 1910 | 001330501 | second print of ha-Nagid |
 | Davidson, *Sepher Shaashuim*, 1914 | 008398771 | Ibn Zabara |
-| Brody, Halevi's *Diwan*, 1896 and 1901 | 100788061, 100163930 | the poems of vol. 2, if one of them has it |
+| Brody, Halevi's *Diwan*, 1896 and 1901 | 100788061, 100163930 | the poems of vol. 2, if one of them has it (archive.org `divanjuda01judauoft` and `divanjuda02judauoft` are only notes) |
+
+The two books on disk were searched by their machine text for the five poems that still wait: no match. The text has errors, so this is not proof. What is still to be downloaded: [issue 1](https://github.com/openseforim/golden-age-poems/issues/1).
