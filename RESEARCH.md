@@ -82,3 +82,27 @@ Free: Nina Salaman, *Selected Poems of Jehudah Halevi*, 1924, which probably has
 - No. 28 g (39177, the horse race): the sense of הבקר in its third row is not clear. No. 28 h (39211): Ben-Yehuda has other rhyme words (צצים, קוצים) than the
   print (פרות, סורות), so it is another version. No Ben-Yehuda text found for no. 39 (the riddle), no. 75, no. 84 and nos. 142-143.
 - Date and occasion of the lament (the Almohads, 1140s): Posen Library, https://www.posenlibrary.com/node/12604 .
+
+## Prints for the rest of the work (searched 28-Dec-2026)
+
+Folder of the scans: `openseforim-scans/scans/golden-age-poems/`; `downloads.csv` there is the list of the files at archive.org (16 files, with MD5).
+
+Found for the poems that waited for a print:
+- ha-Nagid, אלוה עז: Harkavy, *Zikhron Rabi Shemuel ha-Nagid*, 1879, printed p. 30 on (PDF p. 40 on) of `scans/harkavy-zikhron/zikhron-1-1_shmuel-ha-nagid_hb38053.pdf`. Seen.
+- Abraham ibn Ezra, the chess poem: D. Kahana, *Rabbi Avraham ibn Ezra*, Warsaw 1894, archive.org `poems00ibne`. Its first words are in the machine text; the page is not seen
+  yet. Hyde's book on chess (1694) can be a second witness; not opened.
+- Ibn Gabirol, נחר בקראי: only its first words are quoted in Kaempf 1858 and in the notes volume of Bialik and Ravnitzky (1927).
+
+At HathiTrust, from the lists of the Online Books Page (none opened; "US" = access only from the United States):
+
+| Print | Record | What we hope to find |
+|---|---|---|
+| Brody, *Shir ha-Shirim*, all secular poems of Ibn Gabirol, 1898 | 100638939 | נחר בקראי, ככלות ייני, כתב סתיו |
+| Bialik, Ravnitzky and Yellin, *Shirei Moshe ibn Ezra*, 1928 | 000982495 (US) | כתנות פסים, דדי יפת תאר |
+| Dukes, *Moses ben Esra aus Granada*, 1839 | 006630089 | the same two poems |
+| Moses ibn Ezra, *Tarshish*, ed. Günzburg, 1886 | 100540001 | the whole book of homonym poems |
+| Edelman and Dukes, *Treasures of Oxford*, 1851 | 012411161 | poems of Moses ibn Ezra and others |
+| Geiger, *Tsitsim u-Feraḥim*, 1856 | 006630075 | poems of Spain and Italy |
+| Brody, *Kol Shirei R. Shmuel ha-Nagid*, 1910 | 001330501 | second print of ha-Nagid |
+| Davidson, *Sepher Shaashuim*, 1914 | 008398771 | Ibn Zabara |
+| Brody, Halevi's *Diwan*, 1896 and 1901 | 100788061, 100163930 | the poems of vol. 2, if one of them has it |
