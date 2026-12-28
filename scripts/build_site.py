@@ -35,6 +35,7 @@ class Builder(play.Builder):
         if kw.get("write", True) and f.exists():
             t = f.read_text(encoding="utf-8")
             t = re.sub(r"benyehuda\.org/read/BY#ch(\d+)", r"benyehuda.org/read/\1", t)
+            t = t.replace("<h2>Uncertain renderings</h2>", "<h2>Notes</h2>")   # most of them explain a word play
             t = t.replace("this scene on Project Ben-Yehuda", "this poem on Project Ben-Yehuda")
             t = re.sub(r' data-scan-img="scans/p(\d+)\.jpg"', lambda m: (
                 f' data-scan-img="https://archive.org/download/{C.SCAN_ID}/page/n{int(m[1]) + C.PDF_OFFSET}_w900.jpg"'), t)
