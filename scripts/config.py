@@ -93,7 +93,7 @@ WORK = {"schema": 1, "slug": SLUG, "order": 40, "kind": "translation",
                          "scan_url": "https://archive.org/details/newhebrewschoolo00brod"},
         "method": "Line-aligned Hebrew and English; the typed Hebrew text compared with the scan.",
         "cite": "*Secular Hebrew Poems of Medieval Spain* (*Sha'ar ha-Shir*), Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
-        "url": "https://openseforim.org/golden-age-poems/", "repo": "https://github.com/openseforim/golden-age-poems",
+        "url": "https://openseforim.org/golden-age-poems/", "repo": "https://github.com/openseforim/golden-age-poems", "doi": "10.5281/zenodo.25727626",
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
 
 SHORT = "Secular Hebrew Poems of Medieval Spain"
