@@ -2,7 +2,8 @@
 
 Usage: py -3.13 -I scripts/build_site.py [--show NN | --check NN]     (see oskit.play in the build kit)
 The poets are the "acts" and the poems the "scenes" of the kit's verse builder. Its own here: each poem links to its own work on
-Project Ben-Yehuda, the scan images come from archive.org, and the labels name the poem.
+Project Ben-Yehuda, the scan images are our own copies in docs/scans
+(make_scans.py; a page without a copy is shown from archive.org), and the labels name the poem.
 """
 import html
 import json
@@ -14,6 +15,29 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import config as C  # noqa: E402
 from oskit import play  # noqa: E402
+
+
+def scan_img(year, page):
+    """The image of a printed page: our own copy, or the one at archive.org until there is a copy."""
+    own = f"scans/{year}-p{page:03d}.jpg"
+    if (ROOT / "docs" / own).exists():
+        return own
+    sid, off, _ = C.PRINTS[year]
+    return f"https://archive.org/download/{sid}/page/n{page + off}_w900.jpg"
+
+
+def scan_pages():
+    """The names of all pages that the reader shows ("1906-p031"), read from the built pages."""
+    found = set()
+    for f in sorted((ROOT / "docs").glob("part-*.html")):
+        for img in re.findall(r'data-scan-img="([^"]+)"', f.read_text(encoding="utf-8")):
+            if m := re.fullmatch(r"scans/(\d{4}-p\d{3})\.jpg", img):
+                found.add(m[1])
+            else:
+                sid, n = re.search(r"/download/([^/]+)/page/n(\d+)_", img).groups()
+                year = next(y for y, v in C.PRINTS.items() if v[0] == sid)
+                found.add(f"{year}-p{int(n) - C.PRINTS[year][1]:03d}")
+    return sorted(found)
 
 
 class Builder(play.Builder):
@@ -40,7 +64,7 @@ class Builder(play.Builder):
             t = t.replace("<h2>Uncertain renderings</h2>", "<h2>Notes</h2>")   # most of them explain a word play
             t = t.replace("this scene on Project Ben-Yehuda", "this poem on Project Ben-Yehuda")
             t = re.sub(r' data-scan-img="scans/p(\d+)\.jpg"', lambda m: (
-                f' data-scan-img="https://archive.org/download/{C.SCAN_ID}/page/n{int(m[1]) + C.PDF_OFFSET}_w900.jpg"'), t)
+                f' data-scan-img="{scan_img(1906, int(m[1]))}"'), t)
             years = sorted({C.SCANS.get(k, 1906) for k in C.POEMS if k[0] == num})
             t = t.replace("{prints}", " or ".join(f"{y} ({C.PRINTS[y][2]})" for y in years).replace(" or ", ", ", max(0, len(years) - 2)))
             links = " · ".join(f'<a href="https://archive.org/details/{C.PRINTS[y][0]}">The print of {y} at archive.org ↗</a>' for y in years)
@@ -59,7 +83,7 @@ class Builder(play.Builder):
         def link(m):
             n = int(m[1]) + off
             return (f'<a class="pg" href="https://archive.org/details/{sid}/page/n{n}/mode/1up" '
-                    f'data-scan-img="https://archive.org/download/{sid}/page/n{n}_w900.jpg" data-scan-label="p. {m[1]}" '
+                    f'data-scan-img="{scan_img(year, int(m[1]))}" data-scan-label="p. {m[1]}" '
                     f'title="page {m[1]} of the print of {year}: show the scan">')
         return re.sub(r'<a class="pg" [^>]*data-scan-label="p\. (\d+)"[^>]*>', link, b)
 
