@@ -62,6 +62,6 @@ Free: Nina Salaman, *Selected Poems of Jehudah Halevi*, 1924, which probably has
 ## Open questions
 
 - No free print found yet (28-Dec-2026): Moses ibn Ezra, כתנות פסים and דדי יפת תאר; Ibn Gabirol, נחר בקראי, ככלות ייני and כתב סתיו; ha-Nagid,
-  אלוה עז and the chess poem. Places to look: Brody's edition of Moses ibn Ezra (Berlin 1935), Dukes 1839 and 1858, Bialik and Ravnitzky vol. 1, Harkavy 1879.
+  אלוה עז; Abraham ibn Ezra, the chess poem. Places to look: Brody's edition of Moses ibn Ezra (Berlin 1935), Dukes 1839 and 1858, Bialik and Ravnitzky vol. 1, Harkavy 1879.
 - Yekutiel: who he was is not said in the notes, because no source was opened.
 - Halevi's Arabic model for "The trickster": the editors speak of two Arabic lines and do not quote them.
