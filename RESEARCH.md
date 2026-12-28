@@ -72,8 +72,7 @@ Free: Nina Salaman, *Selected Poems of Jehudah Halevi*, 1924, which probably has
 
 ## Open questions
 
-- No free print found yet (28-Dec-2026): Moses ibn Ezra, כתנות פסים and דדי יפת תאר; Ibn Gabirol, נחר בקראי, ככלות ייני and כתב סתיו; ha-Nagid,
-  אלוה עז; Abraham ibn Ezra, the chess poem. Places to look: Brody's edition of Moses ibn Ezra (Berlin 1935), Dukes 1839 and 1858, Bialik and Ravnitzky vol. 1, Harkavy 1879.
+- No print on disk yet (28-Dec-2026): Ibn Gabirol, כתב סתיו; Moses ibn Ezra, דדי יפת תאר. See "Prints for the rest of the work".
 - Yekutiel: who he was is not said in the notes, because no source was opened.
 - Halevi's Arabic model for "The trickster": the editors speak of two Arabic lines and do not quote them.
 
@@ -89,8 +88,14 @@ Folder of the scans: `openseforim-scans/scans/golden-age-poems/`; `downloads.csv
 
 Found for the poems that waited for a print:
 - ha-Nagid, אלוה עז: Harkavy, *Zikhron Rabi Shemuel ha-Nagid*, 1879, printed p. 30 on (PDF p. 40 on) of `scans/harkavy-zikhron/zikhron-1-1_shmuel-ha-nagid_hb38053.pdf`. Seen.
-- Abraham ibn Ezra, the chess poem: D. Kahana, *Rabbi Avraham ibn Ezra*, Warsaw 1894, archive.org `poems00ibne`. Its first words are in the machine text; the page is not seen
-  yet. Hyde's book on chess (1694) can be a second witness; not opened.
+- Abraham ibn Ezra, the chess poem (אשורר שיר במלחמה ערוכה): D. Kahana, *Rabbi Avraham ibn Ezra*, Warsaw 1894, no. קיח, pp. 156-159 (images 182-185 of `abraham-ibn-ezra-kahana-1894_jp2.zip`,
+  counted from 0). Seen, with vowels. Kahana prints two more chess poems, nos. קיז and קיט, and his introduction (pp. 144-151) discusses who wrote them. Hyde 1694 not opened.
+- Moses ibn Ezra, כתנות פסים: Dukes, *Moses ben Esra*, 1839, p. 97, no. 3 (PDF p. 111). Seen: six lines, with vowels; a German translation on p. 50. Davidson, *Thesaurus*, כ 578, gives the same page.
+- Ibn Gabirol, ככלות ייני: Bialik and Ravnitzky, vol. 1, 1924, no. פג, p. 156 (PDF p. 172). Seen, with vowels. The same book has נחר בקראי as no. 2, p. 4 (from its list of poems).
+
+Still to find:
+- Ibn Gabirol, כתב סתיו: not in the lists of poems of Bialik and Ravnitzky vol. 1. Davidson, *Thesaurus*, כ 570, names one print, "שירי שלמה-ב"ר ח"ג א 39": we read this as Bialik and Ravnitzky, vol. 3, part 1, p. 39. Not on disk.
+- Moses ibn Ezra, דדי יפת תאר: no entry in Davidson vol. 2 (looked at under דד), not in the contents of the edition of 1928, not seen in Dukes 1839. Place to look: Brody's edition, Berlin 1935.
 - Ibn Gabirol, נחר בקראי: Dukes, *Shirei Shelomo*, part 1, Hannover 1858, p. 1 (Bavarian State Library, bsb10239872, image 58; seen; the images run backwards). All 40 pages were looked at quickly: ככלות ייני
   and כתב סתיו were not seen. The library marks the scan "no copyright, non-commercial use only".
 
@@ -113,3 +118,8 @@ The two books on disk were searched by their machine text for the five poems tha
 From the National Library of Israel (28-Dec-2026, in the folder of the scans): `ibn-gabirol-brody-1897_issue1_nli.pdf` (only issue 1: six poems to and about Yekutiel), `samuel-ha-nagid-brody-1910_nli.pdf`
 (24 poems with vowels, 80 pp.), `halevi-brody-diwan-v1-1901_nli.pdf` (vol. 1), `moses-ibn-ezra-bialik-1928_v2-notes_nli.pdf` (notes to 77 poems; the first words of a poem stand at the foot of each page: כתנות פסים and דדי יפת תאר
 are not among them, but a short poem inside a page would not show). The 16 files of `downloads.csv` are on disk with the right MD5. The list in the issue is the current one; the table above is older.
+
+Later on 28-Dec-2026: eight more books (inventory with MD5: `issue-1-downloads-28-Dec-2026.csv` in the folder of the scans; all eight checked), Brody's first volume of Halevi in the printing of 1894
+(`halevi-brody-diwan-v1-1894_nli.pdf`), and nine scans of other projects, which stand in this folder too as hard links (Harkavy 1879, six files of Brody's Halevi, two editions of the *Taḥkemoni*).
+The folder has 39 scans. Limits of use: the Bavarian scan of Dukes 1858 and the National Library's copies of Halevi vol. 2 and of Brody's *Shir ha-Shirim* are marked for non-commercial use only.
+Davidson's *Thesaurus* on disk names the prints of a poem: look there first. The scan of its vol. 2 runs backwards, and its machine text has the letters in reversed order.
