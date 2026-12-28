@@ -1,0 +1,45 @@
+# Sources of the Golden Age poems reader (28-Dec-2026)
+
+Each fact has a source opened on 28-Dec-2026, or the mark "not verified". This is a short survey, not yet the full one of the
+procedure (`openseforim-site/NEW_READER.md`, section 0).
+
+## Base edition
+
+H. Brody and K. Albrecht, *Sha'ar ha-Shir. The New-Hebrew School of Poets of the Spanish-Arabian Epoch*, Leipzig, London and New York 1906.
+- Scan used: https://archive.org/details/newhebrewschoolo00brod (Brandeis). Opened: contents, preface, the list of poems (pp. 215-217), and
+  the pages 32-36, 38, 72, 74, 93, 95, 99. Page p of the print is image n(p+15). Clear print; the letters and vowels can be read at full size.
+- Second scan: https://archive.org/details/shaarhashirnewhe00albruoft (Toronto), not opened. German edition of 1905:
+  https://archive.org/details/dieneuhebrisch00brod, not opened.
+- 160 numbers under 35 headings; about 70 secular, by their titles.
+- Editors: Brody (1868-1942), Albrecht (1859-1931), dates from the Online Books Page.
+
+## Typed text: Project Ben-Yehuda (public-domain dump, version 2026-03)
+
+| Poem | Ben-Yehuda | Edition named there | Print of 1906 | Words changed after the print |
+|---|---|---|---|---|
+| ha-Nagid, at his brother's grave | 7629 | Maḥbarot le-Sifrut, 1947-53 | no. 25, p. 32 | 2 |
+| ha-Nagid, the stammering beloved | 22877 | ed. D. Yarden | no. 27, p. 33 | 3 |
+| ha-Nagid, on the battlefield | 6807 | Maḥbarot le-Sifrut, 1947-53 | no. 29, pp. 34-35 | 1 |
+| Ibn Gabirol, the sixteen-year-old | 18570 | none | no. 32, p. 36 | 4 places |
+| Ibn Gabirol, sunset | 18569 | none | no. 35, p. 38 | 0 |
+| Moses ibn Ezra, autumn wine | 278 | none | no. 62, II 12-13, p. 72 | 0 |
+| Moses ibn Ezra, the burning cup | 7588 | none | no. 62, II 20-21, p. 72 | 0 |
+| Moses ibn Ezra, what heals | 1204 | none | no. 62, lines 48-49, p. 74 | 0 |
+| Halevi, the trickster | 8882 | none | no. 78, p. 93 | 0 |
+| Halevi, longing for Zion | 8785 | none | no. 82, p. 95 | 0 |
+| Halevi, drinking song | 8939 | none | no. 86, p. 99 | 0 |
+
+The changes are in `scripts/extract_hebrew.py` (EDITS). Vowels and spelling are those of Ben-Yehuda and can differ from the print: for example
+the print divides במוקד into two words (במו קד, "ardour" in the editors' note), and it has the form עתירתי.
+Three texts come from modern editions; their explanations are not used in our notes, except the date and place in the Arabic heading of no. 29.
+
+## Existing English
+
+Modern selections in copyright: P. Cole (ha-Nagid, Ibn Gabirol), T. Carmi, L. Weinberger, H. Halkin and others: not used and not consulted.
+Free: Nina Salaman, *Selected Poems of Jehudah Halevi*, 1924, which probably has "Longing for Zion": not consulted. The translation here is our own.
+
+## Open questions
+
+- Other prints for famous poems that the book of 1906 lacks (the list is in the candidate file).
+- Yekutiel: who he was is not said in the notes, because no source was opened.
+- Halevi's Arabic model for "The trickster": the editors speak of two Arabic lines and do not quote them.
