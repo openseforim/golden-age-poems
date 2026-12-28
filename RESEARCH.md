@@ -7,7 +7,7 @@ procedure (`openseforim-site/NEW_READER.md`, section 0).
 
 H. Brody and K. Albrecht, *Sha'ar ha-Shir. The New-Hebrew School of Poets of the Spanish-Arabian Epoch*, Leipzig, London and New York 1906.
 - Scan used: https://archive.org/details/newhebrewschoolo00brod (Brandeis). Opened: contents, preface, the list of poems (pp. 215-217), and
-  the pages 32-36, 38, 72, 74, 93, 95, 99. Page p of the print is image n(p+15). Clear print; the letters and vowels can be read at full size.
+  the pages 32-36, 38, 72, 74, 92, 93, 95, 99. Page p of the print is image n(p+15). Clear print; the letters and vowels can be read at full size.
 - Second scan: https://archive.org/details/shaarhashirnewhe00albruoft (Toronto), not opened. German edition of 1905:
   https://archive.org/details/dieneuhebrisch00brod, not opened.
 - 160 numbers under 35 headings; about 70 secular, by their titles.
@@ -28,6 +28,27 @@ H. Brody and K. Albrecht, *Sha'ar ha-Shir. The New-Hebrew School of Poets of the
 | Halevi, the trickster | 8882 | none | no. 78, p. 93 | 0 |
 | Halevi, longing for Zion | 8785 | none | no. 82, p. 95 | 0 |
 | Halevi, drinking song | 8939 | none | no. 86, p. 99 | 0 |
+| ha-Nagid, winter is over | 25974 | none | no. 26, pp. 32-33 | 1 |
+| Halevi, to the departing beloved | 8822 | none | no. 77, pp. 92-93 | 2, and six typing faults |
+
+Poems from other prints (added 28-Dec-2026):
+
+| Poem | Ben-Yehuda | Print | Words changed after the print |
+|---|---|---|---|
+| Halevi, Ophra's washing | 8828 | Salaman no. 25, Hebrew p. 51 | 0 |
+| Halevi, my heart is in the east | 8780 | 1922, p. 179 | 0 |
+| Halevi, ode to Zion | 5366 | 1922, pp. 179-180 | 0 (three typing faults) |
+| Halevi, after fifty, on the sea | 8782 | 1922, pp. 180-181 | 2, in one couplet (one typing fault) |
+| Halevi, has a flood come? | 8741 | 1922, p. 183 | 0 |
+| Abraham ibn Ezra, the flies | 3784 | 1922, p. 208 | 0 |
+| Abraham ibn Ezra, born without luck | 5380 | 1922, pp. 208-209 | 0 |
+| Abraham ibn Ezra, at the lord's house | 3337 | 1922, p. 209 | 0 |
+
+- 1922: H. Brody and M. Wiener, *Anthologia Hebraica* (*Mivḥar ha-Shirah ha-Ivrit*), Leipzig: Insel-Verlag, 1922,
+  https://archive.org/details/anthologiahebrai00brod . Page p is image n(p+27).
+- Salaman: *Selected Poems of Jehudah Halevi*, Hebrew edited by H. Brody, Philadelphia 1924 (the scan is the printing of 1928),
+  https://archive.org/details/selectedpoemsofj00juda . Hebrew page p is image n(p+95). Only the Hebrew was used.
+- Halevi, "To the departing beloved", is also in the print of 1922, pp. 175-176; both prints have אמהרה, where Ben-Yehuda has אמהלה.
 
 The changes are in `scripts/extract_hebrew.py` (EDITS). Vowels and spelling are those of Ben-Yehuda and can differ from the print: for example
 the print divides במוקד into two words (במו קד, "ardour" in the editors' note), and it has the form עתירתי.
@@ -40,6 +61,7 @@ Free: Nina Salaman, *Selected Poems of Jehudah Halevi*, 1924, which probably has
 
 ## Open questions
 
-- Other prints for famous poems that the book of 1906 lacks (the list is in the candidate file).
+- No free print found yet (28-Dec-2026): Moses ibn Ezra, כתנות פסים and דדי יפת תאר; Ibn Gabirol, נחר בקראי, ככלות ייני and כתב סתיו; ha-Nagid,
+  אלוה עז and the chess poem. Places to look: Brody's edition of Moses ibn Ezra (Berlin 1935), Dukes 1839 and 1858, Bialik and Ravnitzky vol. 1, Harkavy 1879.
 - Yekutiel: who he was is not said in the notes, because no source was opened.
 - Halevi's Arabic model for "The trickster": the editors speak of two Arabic lines and do not quote them.

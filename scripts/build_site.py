@@ -39,8 +39,27 @@ class Builder(play.Builder):
             t = t.replace("this scene on Project Ben-Yehuda", "this poem on Project Ben-Yehuda")
             t = re.sub(r' data-scan-img="scans/p(\d+)\.jpg"', lambda m: (
                 f' data-scan-img="https://archive.org/download/{C.SCAN_ID}/page/n{int(m[1]) + C.PDF_OFFSET}_w900.jpg"'), t)
+            years = sorted({C.SCANS.get(k, 1906) for k in C.POEMS if k[0] == num})
+            t = t.replace("{prints}", " or ".join(f"{y} ({C.PRINTS[y][2]})" for y in years).replace(" or ", ", ", max(0, len(years) - 2)))
+            links = " · ".join(f'<a href="https://archive.org/details/{C.PRINTS[y][0]}">The print of {y} at archive.org ↗</a>' for y in years)
+            t, k = re.subn(r'(<p class="srclink">).*?</p>', lambda m: m[1] + links + "</p>", t)
+            assert k == 1
             f.write_text(self.lasting_ids(num, t), encoding="utf-8")
         return n
+
+    @staticmethod
+    def own_scan(year, b):
+        """The page links of a poem that is not in the print of 1906 lead to the scan of its own print."""
+        if year == 1906:
+            return b
+        sid, off, _ = C.PRINTS[year]
+
+        def link(m):
+            n = int(m[1]) + off
+            return (f'<a class="pg" href="https://archive.org/details/{sid}/page/n{n}/mode/1up" '
+                    f'data-scan-img="https://archive.org/download/{sid}/page/n{n}_w900.jpg" data-scan-label="p. {m[1]}" '
+                    f'title="page {m[1]} of the print of {year}: show the scan">')
+        return re.sub(r'<a class="pg" [^>]*data-scan-label="p\. (\d+)"[^>]*>', link, b)
 
     def lasting_ids(self, num, t):
         """The ID of a row names its poem by the number of Project Ben-Yehuda ("p8785-3" = row 3 of work 8785; "p8785" its title), so
@@ -52,6 +71,7 @@ class Builder(play.Builder):
             if b.startswith("scene"):
                 i += 1
             by, k = C.BY_ANCHORS[poems[i]], 0
+            b = self.own_scan(C.SCANS.get(poems[i], 1906), b)
 
             def row(m):
                 nonlocal k
