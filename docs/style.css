@@ -135,3 +135,9 @@ html { scroll-padding-top: 7rem; }
 /* the letters of an acrostic, as in the Tzitzat Novel Tzvi reader */
 .he b.acrostic { font-weight: 800; font-style: italic; text-decoration: underline; text-underline-offset: .14em;
   text-decoration-thickness: .08em; text-decoration-skip-ink: none; }
+
+/* the contents list: the poems under each poet, one step in */
+html:not(#os) .os-toc ol.ch.poems { margin: 0 0 12px; padding-left: 34.4px; }
+html:not(#os) .os-toc ol.ch.poems a { padding: 4px 0; font-size: .95em; flex-wrap: wrap; column-gap: 12px; row-gap: 0; }
+html:not(#os) .os-toc ol.ch.poems .t { text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); }
+html:not(#os) .os-toc ol.ch.poems .he { margin-left: 0; }

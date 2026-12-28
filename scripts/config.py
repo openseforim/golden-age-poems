@@ -47,11 +47,10 @@ DONE, ALL = 18, 85
 PLAN = f"About {round(100 * DONE / ALL)}% of the work is done, counted in poems: the secular pieces of the anthology of 1906, and famous poems that it lacks."
 # The first letters of the lines spell a name: marked in the Hebrew (bold, italic, underlined, as in the Tzitzat Novel Tzvi reader)
 ACROSTICS = {(4, 2): "יהודה"}
-BEFORE = """These poems were not written for the synagogue, though one of them, the "Ode to Zion", was later taken
-into the dirges for the Ninth of Av. They are about wine, love, war, friendship, grief and the longing for Zion, by Jewish poets of Spain in the
-eleventh and twelfth centuries. The poets took their meters and many of their images from Arabic poetry, but many of their
-phrases from the Bible: the references in gray brackets show from where. The beloved is often a "gazelle" or a "fawn", and is often spoken of in the
-masculine. Many poems turn on a word with two senses, which a note explains."""
+BEFORE = """Wine, love, war, friendship, grief and the longing for Zion are the subjects of these poems, by Jewish poets of Spain in the
+eleventh and twelfth centuries. Their meters and many of their images come from Arabic poetry, and many of their phrases from the Bible: the
+references in gray brackets show the verses. The beloved is often a "gazelle" or a "fawn", and is often spoken of in the masculine. Many poems turn
+on a word with two senses, which a note explains. One poem, the "Ode to Zion", was later taken into the dirges for the Ninth of Av."""
 
 ABOUT = """From the tenth to the thirteenth century the Hebrew poets of Spain wrote, beside their poems for the synagogue, a poetry of
 this world: wine, love, friendship, war and grief. They took its meters and many of its images from Arabic, and its words

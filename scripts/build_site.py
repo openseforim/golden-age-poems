@@ -4,6 +4,8 @@ Usage: py -3.13 -I scripts/build_site.py [--show NN | --check NN]     (see oskit
 The poets are the "acts" and the poems the "scenes" of the kit's verse builder. Its own here: each poem links to its own work on
 Project Ben-Yehuda, the scan images come from archive.org, and the labels name the poem.
 """
+import html
+import json
 import re
 import sys
 from pathlib import Path
@@ -100,6 +102,14 @@ class Builder(play.Builder):
         f = self.docs / "index.html"
         t = f.read_text(encoding="utf-8")
         assert t.count("<article>") == 1
+        # under each poet the links to the poems (the shared look of the contents list, one step in)
+        he = {(b["act"], b["scene"]): b["lines"][0] for b in json.loads((self.data / "he_all.json").read_text(encoding="utf-8")) if b["kind"] == "scene"}
+        for num in C.PARTS:
+            page = f"part-{num:02d}.html"
+            li = "\n".join(f'<li><a href="{page}#p{C.BY_ANCHORS[k]}"><span class="t">{html.escape(C.POEMS[k])}</span> '
+                           f'<span class="he" lang="he" dir="rtl">{html.escape(he[k])}</span></a></li>' for k in sorted(C.POEMS) if k[0] == num)
+            t, n = re.subn(rf'(<li><a href="{page}">.*?</a>)</li>', lambda m: f'{m[1]}\n<ol class="ch poems">\n{li}\n</ol></li>', t)
+            assert n == 1, page
         f.write_text(t.replace("<article>", f"<article>\n<h2>Before you read</h2>\n<p>{C.BEFORE}</p>"), encoding="utf-8")
 
 
