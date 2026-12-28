@@ -91,7 +91,8 @@ Found for the poems that waited for a print:
 - ha-Nagid, אלוה עז: Harkavy, *Zikhron Rabi Shemuel ha-Nagid*, 1879, printed p. 30 on (PDF p. 40 on) of `scans/harkavy-zikhron/zikhron-1-1_shmuel-ha-nagid_hb38053.pdf`. Seen.
 - Abraham ibn Ezra, the chess poem: D. Kahana, *Rabbi Avraham ibn Ezra*, Warsaw 1894, archive.org `poems00ibne`. Its first words are in the machine text; the page is not seen
   yet. Hyde's book on chess (1694) can be a second witness; not opened.
-- Ibn Gabirol, נחר בקראי: only its first words are quoted in Kaempf 1858 and in the notes volume of Bialik and Ravnitzky (1927).
+- Ibn Gabirol, נחר בקראי: Dukes, *Shirei Shelomo*, part 1, Hannover 1858, p. 1 (Bavarian State Library, bsb10239872, image 58; seen; the images run backwards). All 40 pages were looked at quickly: ככלות ייני
+  and כתב סתיו were not seen. The library marks the scan "no copyright, non-commercial use only".
 
 At HathiTrust, from the lists of the Online Books Page (none opened; "US" = access only from the United States):
 
@@ -108,3 +109,7 @@ At HathiTrust, from the lists of the Online Books Page (none opened; "US" = acce
 | Brody, Halevi's *Diwan*, 1896 and 1901 | 100788061, 100163930 | the poems of vol. 2, if one of them has it (archive.org `divanjuda01judauoft` and `divanjuda02judauoft` are only notes) |
 
 The two books on disk were searched by their machine text for the five poems that still wait: no match. The text has errors, so this is not proof. What is still to be downloaded: [issue 1](https://github.com/openseforim/golden-age-poems/issues/1).
+
+From the National Library of Israel (28-Dec-2026, in the folder of the scans): `ibn-gabirol-brody-1897_issue1_nli.pdf` (only issue 1: six poems to and about Yekutiel), `samuel-ha-nagid-brody-1910_nli.pdf`
+(24 poems with vowels, 80 pp.), `halevi-brody-diwan-v1-1901_nli.pdf` (vol. 1), `moses-ibn-ezra-bialik-1928_v2-notes_nli.pdf` (notes to 77 poems; the first words of a poem stand at the foot of each page: כתנות פסים and דדי יפת תאר
+are not among them, but a short poem inside a page would not show). The 16 files of `downloads.csv` are on disk with the right MD5. The list in the issue is the current one; the table above is older.
