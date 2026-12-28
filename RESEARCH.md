@@ -30,6 +30,17 @@ H. Brody and K. Albrecht, *Sha'ar ha-Shir. The New-Hebrew School of Poets of the
 | Halevi, drinking song | 8939 | none | no. 86, p. 99 | 0 |
 | ha-Nagid, winter is over | 25974 | none | no. 26, pp. 32-33 | 1 |
 | Halevi, to the departing beloved | 8822 | none | no. 77, pp. 92-93 | 2, and six typing faults |
+| ha-Nagid, a message of victory | 6710 | Maḥbarot le-Sifrut, 1947-53 | no. 24, pp. 31-32 | 8 places |
+| ha-Nagid, the books of later men | 39163 | Maḥbarot le-Sifrut | no. 28 e, p. 34 | 0 |
+| ha-Nagid, the mind and the spheres | 39457 | Maḥbarot le-Sifrut | no. 28 i, p. 34 | 1 |
+| Ibn Gabirol, sunrise | 23410 | ed. D. Yarden | no. 37, p. 39 | 0 (two typing faults) |
+| Ibn Gabirol, the starry sky | 23409, also 18579 | ed. D. Yarden | no. 38, p. 39 | 0 |
+| Moses ibn Ezra, the moon at midnight | 3980 | none | no. 62, II 28-29, p. 72 | 1 |
+| Moses ibn Ezra, the dancer | 2641 | none | no. 62, II 106-107, p. 73 | 0 |
+| Moses ibn Ezra, in the shade of the myrtle | 32000 | Tel Aviv University Press | no. 62, III 1-2, p. 73 | 1 (a form of the same word) |
+| Halevi, greeting to the beloved | 8838 | none | no. 79, pp. 93-94 | 1 |
+| Halevi, for a wedding | 9038 | none | no. 80, p. 94 | 0 |
+| Abraham ibn Ezra, lament for the communities | 27898 | Tel Aviv University | no. 126, pp. 138-140 | 5 places, and typing faults |
 
 Poems from other prints (added 28-Dec-2026):
 
@@ -52,7 +63,7 @@ Poems from other prints (added 28-Dec-2026):
 
 The changes are in `scripts/extract_hebrew.py` (EDITS). Vowels and spelling are those of Ben-Yehuda and can differ from the print: for example
 the print divides במוקד into two words (במו קד, "ardour" in the editors' note), and it has the form עתירתי.
-Three texts come from modern editions; their explanations are not used in our notes, except the date and place in the Arabic heading of no. 29.
+Ten texts come from modern editions; their explanations are not used in our notes, except the Arabic headings of nos. 24 and 29, and "a pool in the garden" for no. 38 (note to 18579).
 
 ## Existing English
 
@@ -65,3 +76,9 @@ Free: Nina Salaman, *Selected Poems of Jehudah Halevi*, 1924, which probably has
   אלוה עז; Abraham ibn Ezra, the chess poem. Places to look: Brody's edition of Moses ibn Ezra (Berlin 1935), Dukes 1839 and 1858, Bialik and Ravnitzky vol. 1, Harkavy 1879.
 - Yekutiel: who he was is not said in the notes, because no source was opened.
 - Halevi's Arabic model for "The trickster": the editors speak of two Arabic lines and do not quote them.
+
+## Looked at and left for later (28-Dec-2026)
+
+- No. 28 g (39177, the horse race): the sense of הבקר in its third row is not clear. No. 28 h (39211): Ben-Yehuda has other rhyme words (צצים, קוצים) than the
+  print (פרות, סורות), so it is another version. No Ben-Yehuda text found for no. 39 (the riddle), no. 75, no. 84 and nos. 142-143.
+- Date and occasion of the lament (the Almohads, 1140s): Posen Library, https://www.posenlibrary.com/node/12604 .

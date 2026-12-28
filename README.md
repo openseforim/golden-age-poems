@@ -1,7 +1,7 @@
 # Secular Hebrew Poems of Medieval Spain
 
 An [Open Seforim](https://openseforim.org/) reader: famous worldly poems of the Hebrew Golden Age, Hebrew and English line by line.
-Since 28-Dec-2026: 21 poems by Samuel ha-Nagid, Solomon ibn Gabirol, Moses ibn Ezra, Judah Halevi and Abraham ibn Ezra. In progress.
+Since 28-Dec-2026: 32 poems by Samuel ha-Nagid, Solomon ibn Gabirol, Moses ibn Ezra, Judah Halevi and Abraham ibn Ezra. In progress.
 
 - **Hebrew:** Project Ben-Yehuda, compared word by word with a free print (1906, 1922 or 1928; `PRINTS` and `SCANS` in `scripts/config.py`); where the print has another word, the print is
   followed and a note gives Ben-Yehuda's reading. Sources: `RESEARCH.md`.
