@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as below."
+title: "Sha'ar ha-Shir: reading edition with English translation"
+type: dataset
+authors:
+  - family-names: Brand
+    given-names: Ezra
+abstract: "Wine, love, war and grief: famous worldly poems of the Hebrew Golden Age, with an English translation line by line. Line-aligned Hebrew and English; the typed Hebrew text compared with the scan."
+license: CC-BY-SA-4.0
+url: "https://openseforim.org/golden-age-poems/"
+repository-code: "https://github.com/openseforim/golden-age-poems"
+languages:
+  - eng
+  - heb
+keywords:
+  - "Judaica"
+  - "Hebrew"
+  - "digital humanities"
+  - "translation"
+  - "digital edition"
