@@ -3,7 +3,7 @@
 Usage: py -3.13 -I scripts/build_site.py [--show NN | --check NN]     (see oskit.play in the build kit)
 The poets are the "acts" and the poems the "scenes" of the kit's verse builder. Its own here: each poem links to its own work on
 Project Ben-Yehuda, the scan images are our own copies in docs/scans
-(make_scans.py; a page without a copy is shown from archive.org), and the labels name the poem.
+(make_scans.py; a page without a copy is shown from archive.org, if the print is there), and the labels name the poem.
 """
 import html
 import json
@@ -23,7 +23,17 @@ def scan_img(year, page):
     if (ROOT / "docs" / own).exists():
         return own
     sid, off, _ = C.PRINTS[year]
+    if not sid:      # no address to show it from: make_scans.py makes the copy
+        return own
     return f"https://archive.org/download/{sid}/page/n{page + off}_w900.jpg"
+
+
+def print_link(year):
+    """The address of a print, the address of one of its pages, and the name of the site."""
+    if year in C.PRINT_LINKS:
+        return C.PRINT_LINKS[year]
+    book = f"https://archive.org/details/{C.PRINTS[year][0]}"
+    return book, book + "/page/n{n}/mode/1up", "archive.org"
 
 
 def scan_pages():
@@ -67,7 +77,7 @@ class Builder(play.Builder):
                 f' data-scan-img="{scan_img(1906, int(m[1]))}"'), t)
             years = sorted({C.SCANS.get(k, 1906) for k in C.POEMS if k[0] == num})
             t = t.replace("{prints}", " or ".join(f"{y} ({C.PRINTS[y][2]})" for y in years).replace(" or ", ", ", max(0, len(years) - 2)))
-            links = " · ".join(f'<a href="https://archive.org/details/{C.PRINTS[y][0]}">The print of {y} at archive.org ↗</a>' for y in years)
+            links = " · ".join(f'<a href="{print_link(y)[0]}">The print of {y} at {print_link(y)[2]} ↗</a>' for y in years)
             t, k = re.subn(r'(<p class="srclink">).*?</p>', lambda m: m[1] + links + "</p>", t)
             assert k == 1
             f.write_text(self.lasting_ids(num, t), encoding="utf-8")
@@ -78,11 +88,11 @@ class Builder(play.Builder):
         """The page links of a poem that is not in the print of 1906 lead to the scan of its own print."""
         if year == 1906:
             return b
-        sid, off, _ = C.PRINTS[year]
+        address = html.escape(print_link(year)[1])
 
         def link(m):
-            n = int(m[1]) + off
-            return (f'<a class="pg" href="https://archive.org/details/{sid}/page/n{n}/mode/1up" '
+            to = address.format(n=int(m[1]) + C.PRINTS[year][1], page=m[1])
+            return (f'<a class="pg" href="{to}" '
                     f'data-scan-img="{scan_img(year, int(m[1]))}" data-scan-label="p. {m[1]}" '
                     f'title="page {m[1]} of the print of {year}: show the scan">')
         return re.sub(r'<a class="pg" [^>]*data-scan-label="p\. (\d+)"[^>]*>', link, b)
@@ -105,16 +115,17 @@ class Builder(play.Builder):
                 return f'<div class="row" id="p{by}-{k}"{m[1]}<a class="ln" href="#p{by}-{k}">{k}</a>'
             b = re.sub(r'<div class="row" id="h\d+"', f'<div class="row" id="p{by}"', b)
             b = re.sub(r'<div class="row" id="l\d+"([^>]*>)<a class="ln" href="#l\d+">\d+</a>', row, b)
-            name = C.ACROSTICS.get(poems[i])
+            name, start, step = C.ACROSTICS.get(poems[i], ("", 0, 1))
             if name and b.startswith("verse"):
-                step, at = k // len(name), -1
+                at = -1
 
                 def mark(m):
                     nonlocal at
                     at += 1
-                    if at % step:
+                    letter, rest = divmod(at - start, step)
+                    if rest or not 0 <= letter < len(name):
                         return m[0]
-                    if m[2][0] != name[at // step]:
+                    if m[2][0] != name[letter]:
                         sys.exit(f"acrostic of {by}: row {at + 1} begins with {m[2]}")
                     return f'{m[1]}<b class="acrostic">{m[2]}</b>'
                 b = re.sub(r'(<p class="he"[^>]*>)([\u05d0-\u05ea][\u0591-\u05c7]*)', mark, b)

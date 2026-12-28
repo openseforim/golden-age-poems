@@ -54,6 +54,11 @@ Poems from other prints (added 28-Dec-2026):
 | Abraham ibn Ezra, the flies | 3784 | 1922, p. 208 | 0 |
 | Abraham ibn Ezra, born without luck | 5380 | 1922, pp. 208-209 | 0 |
 | Abraham ibn Ezra, at the lord's house | 3337 | 1922, p. 209 | 0 |
+| ha-Nagid, the victory over Almería (אלוה עז) | 6877 | Harkavy 1879, pp. 30-45 | 19 notes; 36 rows (118-153) are not in the print, a leaf of its manuscript was lost |
+| Ibn Gabirol, on leaving Saragossa (נחר בקראי) | 7835 | Bialik and Ravnitzky 1924, no. 2, pp. 4-6 | 17 notes; two rows are only in the print |
+| Ibn Gabirol, when my wine runs out | 18574 | Bialik and Ravnitzky 1924, p. 156 | 0 |
+| Moses ibn Ezra, the garden's coat | 6809 | Dukes 1839, p. 97 | 1 |
+| Abraham ibn Ezra, the song of chess | 27924 | Kahana 1894, pp. 156-159 | 11 |
 
 - 1922: H. Brody and M. Wiener, *Anthologia Hebraica* (*Mivḥar ha-Shirah ha-Ivrit*), Leipzig: Insel-Verlag, 1922,
   https://archive.org/details/anthologiahebrai00brod . Page p is image n(p+27).
