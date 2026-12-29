@@ -5,3 +5,4 @@ logs/
 # built by GitHub Actions, not committed
 docs/*.html
 docs/work.json
+work/

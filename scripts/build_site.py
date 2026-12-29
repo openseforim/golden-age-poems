@@ -80,7 +80,10 @@ class Builder(play.Builder):
             links = " · ".join(f'<a href="{print_link(y)[0]}">The print of {y} at {print_link(y)[2]} ↗</a>' for y in years)
             t, k = re.subn(r'(<p class="srclink">).*?</p>', lambda m: m[1] + links + "</p>", t)
             assert k == 1
-            f.write_text(self.lasting_ids(num, t), encoding="utf-8")
+            t = self.lasting_ids(num, t)
+            # the scan label stands before the Hebrew of the row, as in the other readers (owner, 29-Dec-2026)
+            t = re.sub(r'(<p class="he"[^>]*>)((?:(?!</p>).)*?)(<a class="pg"[^>]*>[^<]*</a>)', r"\1\3 \2", t)
+            f.write_text(t, encoding="utf-8")
         return n
 
     @staticmethod

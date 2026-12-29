@@ -41,6 +41,19 @@ H. Brody and K. Albrecht, *Sha'ar ha-Shir. The New-Hebrew School of Poets of the
 | Halevi, greeting to the beloved | 8838 | none | no. 79, pp. 93-94 | 1 |
 | Halevi, for a wedding | 9038 | none | no. 80, p. 94 | 0 |
 | Abraham ibn Ezra, lament for the communities | 27898 | Tel Aviv University | no. 126, pp. 138-140 | 5 places, and typing faults |
+| ha-Nagid, gold and clay | 7107 | Maḥbarot le-Sifrut | no. 28, p. 33 | 2 |
+| ha-Nagid, wisdom and wealth | 39089 | Maḥbarot le-Sifrut | no. 28, p. 33 | 0 (a form of the same verb) |
+| ha-Nagid, rain | 5937 | Maḥbarot le-Sifrut | no. 28, p. 34 | 0 (a form of the same verb) |
+| ha-Nagid, three to speak to gently | 39165 | Maḥbarot le-Sifrut | no. 28, p. 34 | 1 |
+| Ibn Gabirol, to Yekutiel | 4016, also 19398 (Arabic heading) | none | no. 34, pp. 37-38 | 0 |
+| Halevi, on the voyage to Zion | 8952 | none | no. 83, pp. 96-97 | 0 (one place corrected in the print, p. 218) |
+| Halevi, storm at sea | 8746 | none | no. 84, pp. 97-98 | 1 |
+| Dunash, to Ḥasdai ibn Shaprut | 352, also 36845 | none | no. 3, pp. 3-5 | 7 |
+
+The eight last rows were added on 29-Dec-2026, each with a maker and a separate second reader. On the same day the five poems that had no second reader (the victory over Almería, on leaving Saragossa, when my
+wine runs out, the garden's coat, the song of chess) got one: two errors of meaning, two errors in notes, and about 25 smaller changes. The history in the notes on Dunash's poem (Sancho I of León, Queen Toda,
+958) is from Wikipedia, "Hasdai ibn Shaprut" and "Sancho I of León"; Graetz, vol. 5, to which the editors refer, was not opened. The saying of "Gold and clay" stands in the *Hitopadesha*, book 1 (Edwin Arnold's
+translation, Project Gutenberg 13268, "Noble hearts are golden vases").
 
 Poems from other prints (added 28-Dec-2026):
 
@@ -84,7 +97,7 @@ Free: Nina Salaman, *Selected Poems of Jehudah Halevi*, 1924, which probably has
 ## Looked at and left for later (28-Dec-2026)
 
 - No. 28 g (39177, the horse race): the sense of הבקר in its third row is not clear. No. 28 h (39211): Ben-Yehuda has other rhyme words (צצים, קוצים) than the
-  print (פרות, סורות), so it is another version. No Ben-Yehuda text found for no. 39 (the riddle), no. 75, no. 84 and nos. 142-143.
+  print (פרות, סורות), so it is another version. No Ben-Yehuda text found for no. 39 (the riddle), no. 75 and nos. 142-143.
 - Date and occasion of the lament (the Almohads, 1140s): Posen Library, https://www.posenlibrary.com/node/12604 .
 
 ## Prints for the rest of the work (searched 28-Dec-2026)
@@ -94,7 +107,7 @@ Folder of the scans: `openseforim-scans/scans/golden-age-poems/`; `downloads.csv
 Found for the poems that waited for a print:
 - ha-Nagid, אלוה עז: Harkavy, *Zikhron Rabi Shemuel ha-Nagid*, 1879, printed p. 30 on (PDF p. 40 on) of `scans/harkavy-zikhron/zikhron-1-1_shmuel-ha-nagid_hb38053.pdf`. Seen.
 - Abraham ibn Ezra, the chess poem (אשורר שיר במלחמה ערוכה): D. Kahana, *Rabbi Avraham ibn Ezra*, Warsaw 1894, no. קיח, pp. 156-159 (images 182-185 of `abraham-ibn-ezra-kahana-1894_jp2.zip`,
-  counted from 0). Seen, with vowels. Kahana prints two more chess poems, nos. קיז and קיט, and his introduction (pp. 144-151) discusses who wrote them. Hyde 1694 not opened.
+  counted from 0). Seen, with vowels. Kahana prints two more chess poems, nos. קיז and קיט, and his introduction (pp. 144-151) discusses who wrote them. Hyde 1694 (`hyde-chess-1694.pdf`, PDF pp. 268-275) has the poem with a Latin translation; opened on 29-Dec-2026, it agrees with our English in the rows compared.
 - Moses ibn Ezra, כתנות פסים: Dukes, *Moses ben Esra*, 1839, p. 97, no. 3 (PDF p. 111). Seen: six lines, with vowels; a German translation on p. 50. Davidson, *Thesaurus*, כ 578, gives the same page.
 - Ibn Gabirol, ככלות ייני: Bialik and Ravnitzky, vol. 1, 1924, no. פג, p. 156 (PDF p. 172). Seen, with vowels. The same book has נחר בקראי as no. 2, p. 4 (from its list of poems).
 

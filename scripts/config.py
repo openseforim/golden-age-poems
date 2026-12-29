@@ -11,7 +11,8 @@ BY_ANCHORS = {(1, 1): 7629, (1, 2): 22877, (1, 3): 6807, (2, 1): 18570, (2, 2): 
               (5, 1): 3784, (5, 2): 5380, (5, 3): 3337,
               (1, 5): 6710, (1, 6): 39163, (1, 7): 39457, (2, 3): 23410, (2, 4): 23409, (3, 4): 3980, (3, 5): 2641, (3, 6): 32000,
               (4, 10): 8838, (4, 11): 9038, (5, 4): 27898,
-              (1, 8): 6877, (2, 5): 7835, (2, 6): 18574, (3, 7): 6809, (5, 5): 27924}
+              (1, 8): 6877, (2, 5): 7835, (2, 6): 18574, (3, 7): 6809, (5, 5): 27924,
+              (1, 9): 7107, (1, 10): 39089, (1, 11): 5937, (1, 12): 39165, (2, 7): 4016, (4, 12): 8952, (4, 13): 8746, (6, 1): 352}
 POEMS = {(1, 1): "At his brother's grave", (1, 2): "The stammering beloved", (1, 3): "On the battlefield",
          (2, 1): "The despair of a sixteen-year-old", (2, 2): "Sunset, on the death of Yekutiel",
          (3, 1): "Autumn wine", (3, 2): "The burning cup", (3, 3): "What heals",
@@ -23,7 +24,9 @@ POEMS = {(1, 1): "At his brother's grave", (1, 2): "The stammering beloved", (1,
          (2, 3): "Sunrise", (2, 4): "The starry sky", (3, 4): "The moon at midnight", (3, 5): "The dancer", (3, 6): "In the shade of the myrtle",
          (4, 10): "Greeting to the beloved", (4, 11): "For a wedding", (5, 4): "Lament for the communities of Spain and North Africa",
          (1, 8): "Shirah: the victory over Almería", (2, 5): "On leaving Saragossa", (2, 6): "When my wine runs out",
-         (3, 7): "The garden's coat of many colors", (5, 5): "The song of chess"}
+         (3, 7): "The garden's coat of many colors", (5, 5): "The song of chess",
+         (1, 9): "Gold and clay", (1, 10): "Wisdom and wealth", (1, 11): "Rain", (1, 12): "Three to speak to gently", (2, 7): "To Yekutiel",
+         (4, 12): "On the voyage to Zion", (4, 13): "Storm at sea", (6, 1): "To Ḥasdai ibn Shaprut"}
 # The prints: archive.org id (None: the print is elsewhere, see PRINT_LINKS), image number minus printed page, editor. A poem that is not in SCANS is in the print of 1906.
 PRINTS = {1906: ("newhebrewschoolo00brod", 15, "Brody and Albrecht"), 1922: ("anthologiahebrai00brod", 27, "Brody and Wiener"),
           1928: ("selectedpoemsofj00juda", 95, "Brody and Salaman"), 1894: ("poems00ibne", 25, "Kahana"),
@@ -43,35 +46,37 @@ SKIP_EMPTY = True
 PAGES, FIXES = {}, []  # the page starts are in data/he_all.json
 
 PARTS = {
-    1: ("Samuel ha-Nagid", "Eight poems of the vizier and general of Granada (993–1056): at his brother's grave, "
-        "a stammering beloved, a prayer on the battlefield, a spring feast, a victory message sent by dove, two epigrams, "
-        "and the long song of victory over the army of Almería", (1, 1), (1, 8)),
-    2: ("Solomon ibn Gabirol", "Six poems (11th century): the despair of a sixteen-year-old, a sunset in mourning, the sunrise, the starry sky, "
-        "the complaint on leaving Saragossa, and a joke on a host who served water", (2, 1), (2, 6)),
+    1: ("Samuel ha-Nagid", "Twelve poems of the vizier and general of Granada (993–1056): at his brother's grave, "
+        "a stammering beloved, a prayer on the battlefield, a spring feast, a victory message sent by dove, six epigrams, "
+        "and the long song of victory over the army of Almería", (1, 1), (1, 12)),
+    2: ("Solomon ibn Gabirol", "Seven poems (11th century): the despair of a sixteen-year-old, a sunset in mourning, the sunrise, the starry sky, "
+        "the complaint on leaving Saragossa, a joke on a host who served water, and a song for his patron Yekutiel", (2, 1), (2, 7)),
     3: ("Moses ibn Ezra", "Seven short poems on wine, gardens and a dancer (Granada, about 1055 – after 1138), with \"The garden's coat of many colors\"",
         (3, 1), (3, 7)),
-    4: ("Judah Halevi", "Eleven poems (died 1141) of love, wine, a wedding, the longing for Zion and the voyage there, with \"My heart is in the east\" "
-        "and the \"Ode to Zion\"", (4, 1), (4, 11)),
+    4: ("Judah Halevi", "Thirteen poems (died 1141) of love, wine, a wedding, the longing for Zion and the voyage there, with \"My heart is in the east\", "
+        "the \"Ode to Zion\" and \"Storm at sea\"", (4, 1), (4, 13)),
     5: ("Abraham ibn Ezra", "Five poems of the wandering scholar (12th century): the flies, his bad luck, a visit to a patron, the lament for the lost "
         "communities of Spain and North Africa, and the song of chess", (5, 1), (5, 5)),
+    6: ("Dunash ben Labrat", "The oldest poet here (10th century), who brought the Arabic meters into Hebrew: his poem in praise of Ḥasdai ibn Shaprut, the Jewish "
+        "statesman of Córdoba who brought a king and a queen of the Christian north to the caliph", (6, 1), (6, 1)),
 }
-POETS_HE = {1: "שמואל הנגיד", 2: "שלמה אבן גבירול", 3: "משה אבן עזרא", 4: "יהודה הלוי", 5: "אברהם אבן עזרא"}   # above the title of each part
+POETS_HE = {1: "שמואל הנגיד", 2: "שלמה אבן גבירול", 3: "משה אבן עזרא", 4: "יהודה הלוי", 5: "אברהם אבן עזרא", 6: "דונש בן לברט"}   # above the title of each part
 # How much is done. The plan: the secular pieces of the anthology of 1906 (by their titles about 70 of its 160 numbers) and 15 famous poems
-# that it lacks (list: benyehuda-inventory/pre-1885/FAMOUS-SECULAR-POETRY.md). Here whole: nos. 24, 25, 26, 27, 29, 32, 35, 37, 38,
-# 77, 78, 79, 80, 82, 86, 126 and 13 of the 15; of no. 28 (epigrams) two and of no. 62 (the Tarshish) six pieces, not counted.
-DONE, ALL = 29, 85
+# that it lacks (list: benyehuda-inventory/pre-1885/FAMOUS-SECULAR-POETRY.md). Here whole: nos. 3, 24, 25, 26, 27, 29, 32, 34, 35, 37, 38,
+# 77, 78, 79, 80, 82, 83, 84, 86, 126 and 13 of the 15; of no. 28 (epigrams) six and of no. 62 (the Tarshish) six pieces, not counted.
+DONE, ALL = 33, 85
 PLAN = f"About {round(100 * DONE / ALL)}% of the work is done, counted in poems: the secular pieces of the anthology of 1906, and famous poems that it lacks."
 # The first letters of the lines spell a name: marked in the Hebrew (bold, italic, underlined, as in the Tzitzat Novel Tzvi reader)
 # (name, first row counted from 0, rows from one letter to the next)
-ACROSTICS = {(4, 2): ("יהודה", 0, 2), (2, 6): ("שלמה", 2, 4)}
-BEFORE = """Wine, love, war, friendship, grief and the longing for Zion are the subjects of these poems, by Jewish poets of Spain in the
-eleventh and twelfth centuries. Their meters and many of their images come from Arabic poetry, and many of their phrases from the Bible: the
+ACROSTICS = {(4, 2): ("יהודה", 0, 2), (2, 6): ("שלמה", 2, 4), (4, 13): ("יהודה", 0, 14)}
+BEFORE = """Wine, love, war, friendship, grief and the longing for Zion are the subjects of these poems, by Jewish poets of Spain from the
+tenth to the twelfth century. Their meters and many of their images come from Arabic poetry, and many of their phrases from the Bible: the
 references in gray brackets show the verses. The beloved is often a "gazelle" or a "fawn", and is often spoken of in the masculine. Many poems turn
 on a word with two senses, which a note explains. One poem, the "Ode to Zion", was later taken into the dirges for the Ninth of Av."""
 
 ABOUT = """From the tenth to the thirteenth century the Hebrew poets of Spain wrote, beside their poems for the synagogue, a poetry of
 this world: wine, love, friendship, war and grief. They took its meters and many of its images from Arabic, and its words
-from the Bible. The reader now has thirty-seven of these poems, by five poets."""
+from the Bible. The reader now has forty-five of these poems, by six poets."""
 
 INDEX_BODY = """<h2>The Hebrew text</h2>
 <ul>
@@ -106,8 +111,8 @@ checked against the verse. Verse numbers are those of the Hebrew Bible.</li>
 
 WORK = {"schema": 1, "slug": SLUG, "order": 40, "kind": "translation",
         "title": "*Sha'ar ha-Shir*", "short_title": "*Sha'ar ha-Shir*",
-        "title_he": TITLE_HE, "author": "Samuel ha-Nagid, Solomon ibn Gabirol, Moses ibn Ezra, Judah Halevi, Abraham ibn Ezra", "source_lang": "Hebrew",
-        "status_label": "In progress · 37 poems by 5 poets",
+        "title_he": TITLE_HE, "author": "Dunash ben Labrat, Samuel ha-Nagid, Solomon ibn Gabirol, Moses ibn Ezra, Judah Halevi, Abraham ibn Ezra", "source_lang": "Hebrew",
+        "status_label": "In progress · 45 poems by 6 poets",
         "start": "part-01.html", "start_label": "Samuel ha-Nagid",
         "summary": "Wine, love, war and grief: famous worldly poems of the Hebrew Golden Age, with an English translation line by line.",
         "base_edition": {"label": "Brody and Albrecht, Sha'ar ha-Shir, 1906, and six other prints; text from Project Ben-Yehuda",

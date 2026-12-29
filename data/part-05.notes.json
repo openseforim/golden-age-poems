@@ -9,8 +9,11 @@
  "8": {"he": "בְּיָד אָמָה אֲשֶׁר קַשְׁתָּהּ / מְאֹד תוֹרֶה", "note": "The soul is in the hand of the maidservant. She is Hagar, the mother of Ishmael, and stands for the Muslims. Ishmael became an archer (Genesis 21:20)."},
  "9": {"he": "אשורר שיר במלחמה", "note": "The print of 1894 has the heading \"Verses on the game of chess by Abraham ibn Ezra\". Many old manuscripts have his name, but M. Steinschneider, in 1873, held that the poem is not his. It was first printed by Thomas Hyde in 1694."},
  "10": {"he": "יְדַמֶּה כִּי אֱדוֹמִים הֵם וְכוּשִׁים", "note": "The red pieces and the black ones. Edom is from the word for \"red\", and Cush is a country of black people, south of Egypt."},
- "11": {"he": "וְהָרַגְלִים יְבוֹאוּן בַּתְּחִלָּה", "note": "The foot soldiers are the pawns. The other pieces have here their old names: the ferz (now the queen), the elephant (the bishop), the horse (the knight) and the rook."},
- "12": {"he": "לְכָל עֵבֶר שְׁלֹשָׁה בַּמְּסִלָּה", "note": "Probably the double step of a pawn at its first move, if the square on which it stands is counted too. The elephant's \"three\", below, seems to be counted in the same way: in the old game that piece jumped to the second square on the diagonal."},
- "13": {"he": "כְּמוֹ פָּרָז לְכָל פָּנִים", "note": "Paraz is the ferz, from the Persian and Arabic word for a counselor. In the old game it moved only one square, on the diagonal."},
- "14": {"he": "וְאֵין מַצִּיל – וְלַהֶרֶג יְהִי מָט", "note": "Mat, \"totters\", is also the sound of the word \"mate\" in chess."}
+ "11": {"he": "אֱדוֹמִים יֵצְאוּ אֶל אַחֲרֵיהֶם", "note": "It seems that the black side makes the first move and the red side follows."},
+ "12": {"he": "וְהָרַגְלִים יְבוֹאוּן בַּתְּחִלָּה", "note": "The foot soldiers are the pawns. The other pieces have here their old names: the ferz (now the queen), the elephant (the bishop), the horse (the knight) and the rook."},
+ "13": {"he": "לְכָל עֵבֶר שְׁלֹשָׁה בַּמְּסִלָּה", "note": "Probably the double step of a pawn at its first move, if the square on which it stands is counted too. The elephant's \"three\", below, seems to be counted in the same way: in the old game that piece jumped to the second square on the diagonal."},
+ "14": {"he": "כְּמוֹ פָּרָז לְכָל פָּנִים", "note": "Paraz is the ferz, from the Persian and Arabic word for a counselor. In the old game it moved only one square, on the diagonal."},
+ "15": {"he": "בְּתוֹךְ בָּתִּים שְׁלֹשָׁה", "note": "The \"squares\" (literally \"houses\") are those of the board. The knight's jump is probably counted here with the square from which it starts: it ends in the third row or the third column."},
+ "16": {"he": "וְיִגְעַר בּוֹ", "note": "The \"rebuke\" is probably the call of check, after which the king must leave his square."},
+ "17": {"he": "וְאֵין מַצִּיל – וְלַהֶרֶג יְהִי מָט", "note": "Mat, \"totters\", is also the word \"mate\" of chess (shah mat). Thomas Hyde already read it so in his Latin translation of 1694: the king \"will become Mât\"."}
 }

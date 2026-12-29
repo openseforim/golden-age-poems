@@ -1,14 +1,14 @@
 """Make data/he_all.json from the Ben-Yehuda texts in source/ (fetch_source.py). One row is one half-line of verse.
 
 Rule: the text is that of Project Ben-Yehuda, compared word by word with the scan of a print (that of 1906; SCANS in config.py names the others). Where the print has
-another word, the print is followed (EDITS) and a numbered note (data/ed_notes.*.json) gives the reading of Ben-Yehuda.
+another word, the print is followed (EDITS; for the poems since 30-Dec-2026, which are whole files in data/added/, the readings stand there) and a numbered note (data/ed_notes.*.json) gives the reading of Ben-Yehuda.
 Spelling and vowels stay as on Ben-Yehuda. act = the poet, scene = the poem."""
 import json,re,sys,unicodedata
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT=Path(__file__).resolve().parents[1]
 N=lambda s:unicodedata.normalize("NFC",s)
-ACTS=(1,2,3,4,5)   # the poets, in the order of PARTS in config.py
+ACTS=(1,2,3,4,5,6)   # the poets, in the order of PARTS in config.py
 # (act, scene): Ben-Yehuda id, Hebrew heading, printed page, rows, (row index, page) for a page that starts inside the poem
 POEMS={(1,1):(7629,"הים ביני",32,30,None),(1,2):(22877,"איה צבי",33,10,None),(1,3):(6807,"ראה היום",34,20,(8,35)),
        (2,1):(18570,"מליצתי בדאגתי",36,20,None),(2,2):(18569,"ראה שמש",38,8,None),
@@ -137,6 +137,13 @@ for a in ACTS:
         if extra: b["pages"]=[list(x) for x in extra] if isinstance(extra,list) else [list(extra)]
         blocks.append(b)
 assert len(used)==len(EDITS)
+# the poems of data/added/<act>-<scene>.json (scripts/add_poem.py puts them there): their Hebrew is final; they stand after the older poems of their poet
+for f in sorted((ROOT/"data"/"added").glob("*.json"),key=lambda f:[int(x) for x in f.stem.split("-")]):
+    d=json.loads(f.read_text(encoding="utf-8")); a,s=d["act"],d["scene"]
+    new=[{"kind":"scene","act":a,"scene":s,"lines":[d["head"]],"calls":[],"pages":[[0,d["page"]]]},
+         {"kind":"verse","act":a,"scene":s,"lines":[N(x) for x in d["lines"]],"calls":d["calls"],"pages":d["pages"]}]
+    at=max([i for i,b in enumerate(blocks) if b["act"]<=a],default=-1)+1
+    blocks[at:at]=new
 (ROOT/"data"/"he_all.json").write_text(json.dumps(blocks,ensure_ascii=False,indent=1),encoding="utf-8")
 for b in blocks:
     print("---",b["kind"],b["act"],b["scene"],b["calls"]); print("\n".join(b["lines"]))

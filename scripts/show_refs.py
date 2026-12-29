@@ -3,7 +3,7 @@ import json,re,sys
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 R=Path(__file__).resolve().parents[1]; T=R.parent/"corpora"/"sefaria"
-B={"Job":"Job","Prov":"Proverbs","Song":"Song of Songs","Exod":"Exodus","Jer":"Jeremiah","Ps":"Psalms","Isa":"Isaiah","Gen":"Genesis","Lam":"Lamentations","1 Chr":"I Chronicles","1 Kgs":"I Kings","1 Sam":"I Samuel","Deut":"Deuteronomy","2 Sam":"II Samuel","Josh":"Joshua","Zech":"Zechariah","Lev":"Leviticus","2 Kgs":"II Kings","Num":"Numbers","Ezek":"Ezekiel","Mic":"Micah","Joel":"Joel","Eccl":"Ecclesiastes","Zeph":"Zephaniah","Dan":"Daniel","Jonah":"Jonah","Judg":"Judges","2 Chr":"II Chronicles","Amos":"Amos","Hos":"Hosea","Esth":"Esther","Nah":"Nahum","Isaiah":"Isaiah","Jeremiah":"Jeremiah","Genesis":"Genesis","1 Kings":"I Kings","Ruth":"Ruth"}
+B={"Hab":"Habakkuk","Job":"Job","Prov":"Proverbs","Song":"Song of Songs","Exod":"Exodus","Jer":"Jeremiah","Ps":"Psalms","Isa":"Isaiah","Gen":"Genesis","Lam":"Lamentations","1 Chr":"I Chronicles","1 Kgs":"I Kings","1 Sam":"I Samuel","Deut":"Deuteronomy","2 Sam":"II Samuel","Josh":"Joshua","Zech":"Zechariah","Lev":"Leviticus","2 Kgs":"II Kings","Num":"Numbers","Ezek":"Ezekiel","Mic":"Micah","Joel":"Joel","Eccl":"Ecclesiastes","Zeph":"Zephaniah","Dan":"Daniel","Jonah":"Jonah","Judg":"Judges","2 Chr":"II Chronicles","Amos":"Amos","Hos":"Hosea","Esth":"Esther","Nah":"Nahum","Isaiah":"Isaiah","Jeremiah":"Jeremiah","Genesis":"Genesis","1 Kings":"I Kings","Ruth":"Ruth"}
 files={}
 def verse(b,c,v):
     n=B[b]
