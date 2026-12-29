@@ -64,11 +64,17 @@ POETS_HE = {1: "שמואל הנגיד", 2: "שלמה אבן גבירול", 3: "�
 # How much is done. The plan: the secular pieces of the anthology of 1906 (by their titles about 70 of its 160 numbers) and 15 famous poems
 # that it lacks (list: benyehuda-inventory/pre-1885/FAMOUS-SECULAR-POETRY.md). Here whole: nos. 3, 24, 25, 26, 27, 29, 32, 34, 35, 37, 38,
 # 77, 78, 79, 80, 82, 83, 84, 86, 126 and 13 of the 15; of no. 28 (epigrams) six and of no. 62 (the Tarshish) six pieces, not counted.
-DONE, ALL = 33, 85
-PLAN = f"About {round(100 * DONE / ALL)}% of the work is done, counted in poems: the secular pieces of the anthology of 1906, and famous poems that it lacks."
+# Not in the plan: the twelve pieces of al-Ḥarizi (nos. 149-160), all from the Taḥkemoni, which is complete on the site (owner, 29-Dec-2026).
+DONE, ALL = 33, 74
+HARIZI = ("Judah al-Ḥarizi", "יהודה אלחריזי", "His pieces in the anthology of 1906 are all from the <i>Taḥkemoni</i>. The whole book is on this site, in Hebrew and English: ",
+          [("03", "the poets of Spain"), ("06", "the unhappy marriage"), ("08", "the letter with two meanings"), ("09", "poems made on the spot"), ("13", "soul, body and mind"),
+           ("20", "the seven young women"), ("24", "the prayer leader of Mosul"), ("35", "the graves of Ezra and Ezekiel"), ("50", "epigrams")])
+PLAN = f"About {round(100 * DONE / ALL)}% of the work is done, counted in poems: the secular pieces of the anthology of 1906 (without those of al-Ḥarizi, which are in our Taḥkemoni), and famous poems that it lacks."
 # The first letters of the lines spell a name: marked in the Hebrew (bold, italic, underlined, as in the Tzitzat Novel Tzvi reader)
 # (name, first row counted from 0, rows from one letter to the next)
 ACROSTICS = {(4, 2): ("יהודה", 0, 2), (2, 6): ("שלמה", 2, 4), (4, 13): ("יהודה", 0, 14)}
+# A name inside the rows, as the print shows it with larger letters: (name, [(row, word) of each letter, counted from 0])
+ACROSTICS_IN = {(6, 1): ("דונש", [(0, 0), (0, 3), (1, 0), (1, 3)])}
 BEFORE = """Wine, love, war, friendship, grief and the longing for Zion are the subjects of these poems, by Jewish poets of Spain from the
 tenth to the twelfth century. Their meters and many of their images come from Arabic poetry, and many of their phrases from the Bible: the
 references in gray brackets show the verses. The beloved is often a "gazelle" or a "fawn", and is often spoken of in the masculine. Many poems turn

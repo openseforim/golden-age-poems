@@ -71,6 +71,7 @@ class Builder(play.Builder):
         if kw.get("write", True) and f.exists():
             t = f.read_text(encoding="utf-8")
             t = re.sub(r"benyehuda\.org/read/BY#ch(\d+)", r"benyehuda.org/read/\1", t)
+            t = re.sub(r'\s*<a class="by[^>]*/BY#ch[a-z][^>]*>.*?</a>', "", t)   # a piece that Ben-Yehuda lacks, typed by us: its key is a word ("zabara-145")
             t = t.replace("<h2>Uncertain renderings</h2>", "<h2>Notes</h2>")   # most of them explain a word play
             t = t.replace("this scene on Project Ben-Yehuda", "this poem on Project Ben-Yehuda")
             t = re.sub(r' data-scan-img="scans/p(\d+)\.jpg"', lambda m: (
@@ -132,6 +133,22 @@ class Builder(play.Builder):
                         sys.exit(f"acrostic of {by}: row {at + 1} begins with {m[2]}")
                     return f'{m[1]}<b class="acrostic">{m[2]}</b>'
                 b = re.sub(r'(<p class="he"[^>]*>)([\u05d0-\u05ea][\u0591-\u05c7]*)', mark, b)
+            name, places = C.ACROSTICS_IN.get(poems[i], ("", []))
+            if name and b.startswith("verse"):
+                at = -1
+
+                def mark_in(m):
+                    nonlocal at
+                    at += 1
+                    words = re.split(r"(\s+)", m[2])
+                    for letter, (row, word) in zip(name, places):
+                        if row == at:
+                            w = words[2 * word]
+                            if w[0] != letter:
+                                sys.exit(f"acrostic of {by}: row {row + 1}, word {word + 1} is {w}")
+                            words[2 * word] = re.sub(r"^([\u05d0-\u05ea][\u0591-\u05c7]*)", r'<b class="acrostic">\1</b>', w)
+                    return m[1] + "".join(words) + m[3]
+                b = re.sub(r'(<p class="he"[^>]*>)([\u05d0-\u05ea][^<]*)(<)', mark_in, b)
             out.append(b)
         return '<section class="blk '.join(out)
 
@@ -148,6 +165,13 @@ class Builder(play.Builder):
                            f'<span class="he" lang="he" dir="rtl">{html.escape(he[k])}</span></a></li>' for k in sorted(C.POEMS) if k[0] == num)
             t, n = re.subn(rf'(<li><a href="{page}">.*?</a>)</li>', lambda m: f'{m[1]}\n<ol class="ch poems">\n{li}\n</ol></li>', t)
             assert n == 1, page
+        # al-Ḥarizi: his pieces are in our Taḥkemoni
+        name, name_he, text, gates = C.HARIZI
+        links = " · ".join(f'<a href="/tahkemoni/gate-{g}.html">gate {int(g)}, {what}</a>' for g, what in gates)
+        note = f'<p class="elsewhere"><b>{name}</b> <span class="he" lang="he" dir="rtl">{name_he}</span>. {text}{links}.</p>\n'
+        at = t.index("About " + C.PLAN.split("About ")[1][:12])
+        at = t.rindex("<p", 0, at)
+        t = t[:at] + note + t[at:]
         f.write_text(t.replace("<article>", f"<article>\n<h2>Before you read</h2>\n<p>{C.BEFORE}</p>"), encoding="utf-8")
 
 
