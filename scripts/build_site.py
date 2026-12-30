@@ -83,7 +83,7 @@ class Builder(play.Builder):
             assert k == 1
             t = self.lasting_ids(num, t)
             # the scan label stands before the Hebrew of the row, as in the other readers (owner, 29-Dec-2026)
-            t = re.sub(r'(<p class="he"[^>]*>)((?:(?!</p>).)*?)(<a class="pg"[^>]*>[^<]*</a>)', r"\1\3 \2", t)
+            t = re.sub(r'(<p class="he"[^>]*>)((?:(?!</p>).)+?)(<a class="pg"[^>]*>[^<]*</a>)', r"\1\3 \2", t)
             f.write_text(t, encoding="utf-8")
         return n
 
@@ -132,7 +132,7 @@ class Builder(play.Builder):
                     if m[2][0] != name[letter]:
                         sys.exit(f"acrostic of {by}: row {at + 1} begins with {m[2]}")
                     return f'{m[1]}<b class="acrostic">{m[2]}</b>'
-                b = re.sub(r'(<p class="he"[^>]*>)([\u05d0-\u05ea][\u0591-\u05c7]*)', mark, b)
+                b = re.sub(r'(<p class="he"[^>]*>(?:<a class="pg"[^>]*>[^<]*</a> )?)([\u05d0-\u05ea][\u0591-\u05c7]*)', mark, b)
             name, places = C.ACROSTICS_IN.get(poems[i], ("", []))
             if name and b.startswith("verse"):
                 at = -1
@@ -148,7 +148,7 @@ class Builder(play.Builder):
                                 sys.exit(f"acrostic of {by}: row {row + 1}, word {word + 1} is {w}")
                             words[2 * word] = re.sub(r"^([\u05d0-\u05ea][\u0591-\u05c7]*)", r'<b class="acrostic">\1</b>', w)
                     return m[1] + "".join(words) + m[3]
-                b = re.sub(r'(<p class="he"[^>]*>)([\u05d0-\u05ea][^<]*)(<)', mark_in, b)
+                b = re.sub(r'(<p class="he"[^>]*>(?:<a class="pg"[^>]*>[^<]*</a> )?)([\u05d0-\u05ea][^<]*)(<)', mark_in, b)
             out.append(b)
         return '<section class="blk '.join(out)
 
